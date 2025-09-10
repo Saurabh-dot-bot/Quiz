@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Interface for Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Quiz Container">
+    <h2>GENERAL QUIZ</h2>
+    <form id="Quizform">
+    <div class="Question">
+    <p>1.What is the capital of india?</p>
+    </div>
+    <div
+     class="Options">
+    <label><input type="radio"  value="Mumbai" name="City">Mumbai</label>
+    <br>
+    <label><input type="radio"  value="Kolkata" name="City">Kolkata</label>
+    <br>
+    <label><input type="radio"  value="Chennai" name="City">Chennai</label>
+    <br>
+    <label><input type="radio" value="New Delhi" name="City">New Delhi</label>
+    </div>
+    
+    
+    <br>
+    <div class="Question">
+    <p>2.Which city is known as financial capital of india ?</p>
+    </div>
+    <div class="Options">
+    <label><input type="radio"  value="Mumbai" name="City1">Mumbai</label>
+    <br>
+    <label><input type="radio"  value="Kolkata" name="City1">Kolkata</label>
+    <br>
+    <label><input type="radio"  value="Chennai" name="City1">Chennai</label>
+    <br>
+    <label><input type="radio" value="New Delhi" name="City1">New Delhi</label>
+    
+    </div>
+    
+    <br>
+    <div class="Question">
+
+    <p>3.What is the differentiation of sin x ? </p>
+    </div>
+    <div class="Options">
+    <label><input type="radio"  value="Cos x"  name="Differentiation">Cos x</label>
+    <br>
+    <label><input type="radio"  value="Sin x"  name="Differentiation">Sin x</label>
+    <br>
+    <label><input type="radio"  value="Tan x"  name="Differentiation">Tan x</label>
+    <br>
+    <label><input type="radio"  value="Cot x"  name="Differentiation">Cot x</label>
+    </div>
+    
+    
+    <br>
+    <div class="Question">
+        <p>4.SRM university is located in which city?</p>
+        </div>
+        <div class="Options">
+         <label><input type="radio"  value="Varanasi"  name="City2">Varanasi</label>
+         <br>
+         <label><input type="radio"  value="Nagpur"  name="City2">Nagpur</label>
+         <br>
+         <label><input type="radio"  value="Bhopal"  name="City2">Bhopal</label>
+         <br>
+         <label><input type="radio"  value="Chennai"  name="City2">Chennai</label>
+        </div>
+    
+    <br>
+    <div class="Question">
+        <p>5.The largest state of india is?</p>
+        </div>
+        <div class="Options">
+         <label><input type="radio"  value="Bihar"  name="State">Bihar</label>
+         <br>
+         <label><input type="radio"  value="Punjab"  name="State">Punjab</label>
+         <br>
+         <label><input type="radio"  value="Gujarat"  name="State">Gujarat</label>
+         <br>
+         <label><input type="radio"  value="Rajasthan"  name="State">Rajasthan</label>
+        </div>
+    
+
+    <button type="button" onclick="submitQuiz()">Submit</button>
+    <p>Scroll down for result</p>
+    </form>
+    <div class="result" id="result"></div>
+    <div class="feedback" id="feedback"></div>
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
